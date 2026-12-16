@@ -42,4 +42,6 @@ This project is a UI practice project that recreates the WhatsApp Updates screen
 ## 👩‍💻 Developer
 
 Created by Alysha
+<img width="720" height="1600" alt="whatsapp updates page UI" src="https://github.com/user-attachments/assets/8a73071e-3809-4eb6-a84f-90b05384a953" />
+
 
